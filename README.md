@@ -7,9 +7,19 @@ Make the process of **labelling images collected from camera traps** faster thro
 
 https://github.com/user-attachments/assets/07c20ba2-b600-427b-ad81-a816acdad863
 
-[dissertation_example_pages.pdf](https://github.com/user-attachments/files/36330746/dissertation_example_pages.pdf)
+Few selected pages from the dissertation:
+<img width="986" height="910" alt="image" src="https://github.com/user-attachments/assets/5a221e86-74d2-4d8e-a0af-c6a14bc92d05" />
 
-In this repository, the best feature extractor along with the best active learning paradigm are integrated with a custom Desktop app developed in ElectronJS, React.js and Node.js. **The code does not stick to clean code and maintenance standards as due to tight deadlines, I prioritised working on the graded topics. If you’re still interested, here is the code structure:**
+<img width="988" height="831" alt="image" src="https://github.com/user-attachments/assets/c74dd654-48b9-4440-a28a-1b3bf7c0c762" />
+
+<img width="633" height="891" alt="image" src="https://github.com/user-attachments/assets/ddc9cf15-47ac-4119-b804-cd3953d127ea" />
+
+<img width="704" height="687" alt="image" src="https://github.com/user-attachments/assets/6599be65-11ce-45da-b408-05644ee22e7f" />
+
+<img width="629" height="896" alt="image" src="https://github.com/user-attachments/assets/4d513124-e980-43cf-b46a-79033b83dd8d" />
+Please contact me if you'd like to view the full report. 
+
+In this repository, the best feature extractor along with the best active learning paradigm are integrated with a custom Desktop app developed in ElectronJS, React.js and Node.js. **The code does not stick to clean code and maintenance standards due to tight deadlines, I prioritised working on the graded topics. If you’re still interested, here is the code structure:**
 ```
 ├── public                   # Electron static assets
 │
