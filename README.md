@@ -3,6 +3,8 @@ Make the process of **labelling images collected from camera traps** faster thro
 * Integrating active learning to reduce the effort of labelling animals.
 * Building a custom desktop app for interactive model training.
 
+<video src="presentation-compressed.mp4" controls width="100%"></video>
+
 **Results:** reducing the training set by 97.5% resulted in an accuracy drop of only 7.63 points. 
 
 In this repository, the best feature extractor along with the best active learning paradigm are integrated with a custom Desktop app developed in ElectronJS, React.js and Node.js. **The code does not stick to clean code and maintenance standards as due to tight deadlines, I prioritised working on the graded topics. If you’re still interested, here is the code structure:**
